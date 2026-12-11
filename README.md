@@ -1,4 +1,4 @@
-# Jeevan Chauhan — Developer Portfolio
+# Jeevan — Developer Portfolio
 
 A fast, responsive, single-page portfolio for a **Java Full Stack Developer**, built with plain **HTML, CSS and JavaScript**. No frameworks, no build step, no dependencies to install.
 
@@ -13,7 +13,7 @@ A fast, responsive, single-page portfolio for a **Java Full Stack Developer**, b
 
 ## 👤 About me
 
-I'm a Computer Science Engineering graduate (City Engineering College, Bengaluru, 2026 · CGPA 7.88/10) with hands-on experience building backend systems in **Java, Spring Boot and MySQL**. As a Java Full Stack Developer Intern at **Festiva Moments** (Dec 2025 – May 2026) I designed REST APIs for user management and authentication, optimized SQL queries and shipped features in an Agile team.
+I'm a full-stack developer (B.E. Computer Science, City Engineering College, Bengaluru, 2026 · CGPA 7.88/10). As a **freelance full-stack developer** I built and shipped [ecommercetrainingacademyeta.com](https://ecommercetrainingacademyeta.com), a live, paid e-learning platform: Next.js and TypeScript frontend, Express and Prisma backend, Razorpay payments, JWT and email-OTP auth, deployed on Vercel and Render. As a Java Full Stack Developer Intern at **Festiva Moments** (Dec 2025 – May 2026) I built secure Spring Boot REST APIs and optimized MySQL queries in an Agile team.
 
 I'm open to **Software Developer, Backend Developer and Full Stack Developer** roles.
 
@@ -24,8 +24,9 @@ I'm open to **Software Developer, Backend Developer and Full Stack Developer** r
 | Project | What it is | Stack | Code |
 | --- | --- | --- | --- |
 | **CareerHub** | Job alert & career guidance platform: job search with filters, resume management, application tracking, admin analytics, role-based access, HttpOnly JWT auth | React, Vite, Tailwind, Node.js, Express, MongoDB Atlas, Cloudinary, Playwright | [Repo](https://github.com/jeevan9741/CareerHub) |
-| **E-Commerce Training Academy** | E-learning & digital commerce platform: email OTP, Razorpay course purchases, premium video access, referral earnings, admin dashboard | Next.js 16, TypeScript, Express, PostgreSQL (Neon), Prisma, Razorpay, Resend | [Repo](https://github.com/jeevan9741/Ecommerce_webside) |
+| **E-Commerce Training Academy** | E-learning & digital commerce platform: email OTP, Razorpay course purchases, premium video access, referral earnings, admin dashboard | Next.js 16, TypeScript, Express, PostgreSQL (Neon), Prisma, Razorpay, Resend | [Repo](https://github.com/jeevan9741/Ecommerce_webside) · [Live](https://ecommercetrainingacademyeta.com) |
 | **AI-Powered Farmer Advisory System** | Crop management and AI disease detection from crop photos | Spring Boot, React.js, MySQL, Gemini AI | [Repo](https://github.com/jeevan9741/AI-powered-farmer-advisor-system) |
+| **Jungle Bhaag** (in progress) | Physics-based 2D hill-climb racing game for Android & web: procedural terrain, manual gearbox, tilt steering, 20+ automated tests | Godot 4, GDScript | — |
 | **Logistics Tracking System** | Shipment console + public parcel tracking, JWT roles, 69 API tests | React, TypeScript, Express, SQLite | [Repo](https://github.com/jeevan9741/Logistics-Tracking-System) |
 | **Voice Morphing Detection System** | Detects spoofed voice commands for smart-home security | Python, ML, MFCC, IoT | — |
 
@@ -124,4 +125,4 @@ The site is hosted on **GitHub Pages**:
 - Fonts: [Inter](https://rsms.me/inter/), [Plus Jakarta Sans](https://fonts.google.com/specimen/Plus+Jakarta+Sans), [JetBrains Mono](https://www.jetbrains.com/lp/mono/) via Google Fonts
 - UI icons: based on [Lucide](https://lucide.dev/) (ISC) and GitHub Octicons (MIT)
 
-© 2026 Jeevan Chauhan. Designed & built in Bengaluru 🇮🇳
+© 2026 Jeevan. Designed & built in Bengaluru 🇮🇳

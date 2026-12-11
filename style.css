@@ -314,6 +314,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.2; letter-spac
 /* =========================================================
    EXPERIENCE
    ========================================================= */
+.timeline { display: grid; gap: 20px; }
 .exp-card {
   padding: 2rem; border-radius: var(--radius);
   background: var(--surface); border: 1px solid var(--border); box-shadow: var(--shadow-sm);
@@ -324,6 +325,9 @@ h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.2; letter-spac
   font-family: var(--font-display); font-weight: 800; color: #fff;
   background: linear-gradient(135deg, #f97316, #db2777);
 }
+.exp-logo.alt { background: linear-gradient(135deg, #b45309, #f59e0b); font-size: 0.85rem; }
+.exp-meta a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.exp-meta a:hover { color: var(--accent); }
 .exp-title { flex: 1; min-width: 200px; }
 .exp-title h3 { font-size: 1.25rem; }
 .exp-company { color: var(--accent); font-weight: 600; font-size: 0.95rem; }
@@ -371,6 +375,7 @@ h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.2; letter-spac
 }
 .c-green { background: linear-gradient(135deg, #059669, #10b981 60%, #84cc16); }
 .c-violet { background: linear-gradient(135deg, #6d28d9, #8b5cf6 60%, #ec4899); }
+.c-orange { background: linear-gradient(135deg, #c2410c, #f97316 60%, #facc15); }
 .c-blue { background: linear-gradient(135deg, #1d4ed8, #3b82f6 60%, #06b6d4); }
 .proj-body { display: flex; flex-direction: column; flex: 1; padding: 1.5rem 1.5rem 1.4rem; }
 .proj-body h3 { font-size: 1.15rem; margin-bottom: 0.5rem; }
